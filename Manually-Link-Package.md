@@ -54,7 +54,7 @@ dependencies {
 
 ```
 
-> If you still having problem on installing this package, please check the [trouble shooting page](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Trouble-Shooting) or [file an issue](https://github.com/RonRadtke/react-native-blob-util/blob/issues/new)
+> If you still having problem on installing this package, please check the [trouble shooting page](https://github.com/RonRadtke/react-native-blob-util/wiki/Trouble-Shooting) or [file an issue](https://github.com/RonRadtke/react-native-blob-util/issues/new)
 
 ### Link IOS Package
 

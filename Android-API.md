@@ -74,13 +74,13 @@ Here's an example
   })
 ```
 
-### android.addCompleteDownload(options:[AndroidDownloadOption](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#rnfetchblobandroiddownloadoption)):Promise
+### android.addCompleteDownload(options:[AndroidDownloadOption](https://github.com/RonRadtke/react-native-blob-util/wiki/Classes#rnfetchblobandroiddownloadoption)):Promise
 
 `0.10.6`
 
 Using this function to add an existing file to `Downloads` app.
 
-#### options:[AndroidDownloadOption](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#rnfetchblobandroiddownloadoption)
+#### options:[AndroidDownloadOption](https://github.com/RonRadtke/react-native-blob-util/wiki/Classes#rnfetchblobandroiddownloadoption)
 
 An object that for setting the title, description, mime, and notification of the item.
 

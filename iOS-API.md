@@ -7,7 +7,7 @@
 
 `0.10.0`
 
-Open a file in [UIDocumentInteractionController](https://developer.apple.com/reference/uikit/uidocumentinteractioncontroller), this is the default document viewer of iOS, supports several kinds of files. On Android, there's an similar method [android.actionViewIntent](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Android-API#user-content-actionviewintent).
+Open a file in [UIDocumentInteractionController](https://developer.apple.com/reference/uikit/uidocumentinteractioncontroller), this is the default document viewer of iOS, supports several kinds of files. On Android, there's an similar method [android.actionViewIntent](https://github.com/RonRadtke/react-native-blob-util/wiki/Android-API#user-content-actionviewintent).
 
 ### path:string 
 

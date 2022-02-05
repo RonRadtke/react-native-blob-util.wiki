@@ -12,7 +12,7 @@ In version ``0.14.0`` we introduce support for the media store for Android.
 <br>
 This is relevant for supporting Android > 9
 <br>
-[Android Media Store](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/MediaStore)
+[Android Media Store](https://github.com/RonRadtke/react-native-blob-util/wiki/MediaStore)
 
 ## RNFetchBlob Fetch Diagram
 
@@ -26,15 +26,15 @@ When you store the response data in memory, fetch API automatically decide wheth
 
 ## Class RNFetchBlob
 
-### config(options:[RNFetchBlobConfig](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#rnfetchblobconfig):fetch
+### config(options:[RNFetchBlobConfig](https://github.com/RonRadtke/react-native-blob-util/wiki/Classes#rnfetchblobconfig):fetch
 
 `0.5.0`
 
 Config API was introduced in `v0.5.0` which provides some options for the `fetch` task.
 
-see [RNFetchBlobConfig](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#rnfetchblobconfig)
+see [RNFetchBlobConfig](https://github.com/RonRadtke/react-native-blob-util/wiki/Classes#rnfetchblobconfig)
 
-### fetch(method, url, headers, body):[StatefulPromise](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#statefulpromise)
+### fetch(method, url, headers, body):[StatefulPromise](https://github.com/RonRadtke/react-native-blob-util/wiki/Classes#statefulpromise)
 
 `legacy`
 
@@ -74,7 +74,7 @@ RNFetchBlob.fetch('POST', 'http://myupload.com/upload', {
     ])
 ```
 
-### fetch(...).progress(?config, eventListener):Promise<[RNFetchBlobResponse](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#rnfetchblobresponse)>
+### fetch(...).progress(?config, eventListener):Promise<[RNFetchBlobResponse](https://github.com/RonRadtke/react-native-blob-util/wiki/Classes#rnfetchblobresponse)>
 
 `0.9.6`
 
@@ -107,7 +107,7 @@ RNFetchBlob.fetch('GET', 'http://mydownload.com/image/1')
 ```
 
 
-### fetch(...).uploadProgress(?config, eventListener):Promise<[RNFetchBlobResponse](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#rnfetchblobresponse)>
+### fetch(...).uploadProgress(?config, eventListener):Promise<[RNFetchBlobResponse](https://github.com/RonRadtke/react-native-blob-util/wiki/Classes#rnfetchblobresponse)>
 
 After `0.9.6` this method accepts 2 arguments `config` and `eventListener`, if you're upgrading from the previous version, you don't have to change your code, because the `config` is optional.
 
@@ -152,7 +152,7 @@ RNFetchBlob.fetch('GET', 'http://largefile.com/file/1')
     })
 ```
 
-### fetch(...).cancel(eventListener):Promise<[RNFetchBlobResponse](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#rnfetchblobresponse)>
+### fetch(...).cancel(eventListener):Promise<[RNFetchBlobResponse](https://github.com/RonRadtke/react-native-blob-util/wiki/Classes#rnfetchblobresponse)>
 
 `0.7.0`
 
@@ -218,7 +218,7 @@ fetch('http://www.example.com/', {
 })
 ```
 
-usage : Blob body ([how to create a Blob](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Web-API-Polyfills-(experimental)#builddata-optionspromise))
+usage : Blob body ([how to create a Blob](https://github.com/RonRadtke/react-native-blob-util/wiki/Web-API-Polyfills-(experimental)#builddata-optionspromise))
 
 > When request body is a `FormData` the `Blob` in form data will automatically be removed after request sent
 
@@ -268,7 +268,7 @@ File.build('image.png', base64ImageStr, { type: 'image/png;BASE64' })
 
 ### Progress Listeners and Cancellation 
 
-When using fetch replacement, the `fetch` calls will return a [StatefulPromise](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#statefulpromise), it's an object extends `Promise`, which allows you attach upload/download progress listener to it, and also it allows you cancel the task.
+When using fetch replacement, the `fetch` calls will return a [StatefulPromise](https://github.com/RonRadtke/react-native-blob-util/wiki/Classes#statefulpromise), it's an object extends `Promise`, which allows you attach upload/download progress listener to it, and also it allows you cancel the task.
 
 ```js
 
@@ -304,7 +304,7 @@ window.fetch = new RNFetchBlob.polyfill.Fetch({
 
 ### Access RNFB style response object
 
-Instead of standard response object, you can also access [RNFB style response object](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#rnfetchblobresponse) when using fetch replacement
+Instead of standard response object, you can also access [RNFB style response object](https://github.com/RonRadtke/react-native-blob-util/wiki/Classes#rnfetchblobresponse) when using fetch replacement
 
 ```js
 

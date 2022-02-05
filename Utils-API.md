@@ -10,7 +10,7 @@ Session API helps managing cached files, the following function call, will try t
 ```js
 RNFetchBlob.session('mysession')
 ```
-see [Sessions API](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Session-API) for more usages.
+see [Sessions API](https://github.com/RonRadtke/react-native-blob-util/wiki/Session-API) for more usages.
 
 ## RNFetchBlob.base64
 

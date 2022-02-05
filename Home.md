@@ -1,6 +1,6 @@
 # React-Native-Fetch-Blob Wiki
 
-## API documents [Click Here](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/api)
+## API documents [Click Here](https://github.com/RonRadtke/react-native-blob-util/wiki/api)
 
 ## Install Package From Specific Branch (0.10.3+ only)
 
