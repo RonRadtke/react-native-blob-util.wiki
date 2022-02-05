@@ -3,6 +3,9 @@
 - [Link Android Package](#user-content-link-android-package)
 - [Link IOS Package](#user-content-link-ios-package)
 
+### General
+If you're using RN 0.60 or higher, manuall linking should not be required anymore.
+
 ### Link Android Package
 
 Open `android/app/build.gradle`, add this line
@@ -51,26 +54,26 @@ dependencies {
 
 ```
 
-> If you still having problem on installing this package, please check the [trouble shooting page](https://github.com/wkh237/react-native-fetch-blob/wiki/Trouble-Shooting) or [file an issue](https://github.com/wkh237/react-native-fetch-blob/issues/new)
+> If you still having problem on installing this package, please check the [trouble shooting page](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Trouble-Shooting) or [file an issue](https://github.com/RonRadtke/react-native-blob-util/blob/issues/new)
 
-## Link IOS Package
+### Link IOS Package
 
 Open Xcode expand your project in the navigator and right-click `Libraries`, select `Add files to ..`
 
-![](https://raw.githubusercontent.com/wkh237/react-native-fetch-blob/master/img/ios-1.png)
+![](https://github.com/RonRadtke/react-native-blob-util/blob/master/img/ios-1.png)
 
 Select `node_modules/react-native-fetch-blob/ios/RNFetchBlob.xcodeproj`
 
-![](https://raw.githubusercontent.com/wkh237/react-native-fetch-blob/master/img/ios-2.png)
+![](https://github.com/RonRadtke/react-native-blob-util/blob/master/img/ios-2.png)
 
 Click your project in navigator, select your project in **TARGET**, then click `General`
 
-![](https://raw.githubusercontent.com/wkh237/react-native-fetch-blob/master/img/ios-3.png)
+![](https://github.com/RonRadtke/react-native-blob-util/blob/master/img/ios-3.png)
 
 Click `+ sign` under **Linked Frameworks and Libraries**
 
-![](https://raw.githubusercontent.com/wkh237/react-native-fetch-blob/master/img/ios-4.png)
+![](https://github.com/RonRadtke/react-native-blob-util/blob/master/img/ios-4.png)
 
 Select and add `libRNFetchBlob.a`
 
-![](https://raw.githubusercontent.com/wkh237/react-native-fetch-blob/master/img/ios-5.png)
+![](https://github.com/RonRadtke/react-native-blob-util/blob/master/img/ios-5.png)

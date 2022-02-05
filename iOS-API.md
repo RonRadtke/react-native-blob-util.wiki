@@ -7,7 +7,7 @@
 
 `0.10.0`
 
-Open a file in [UIDocumentInteractionController](https://developer.apple.com/reference/uikit/uidocumentinteractioncontroller), this is the default document viewer of iOS, supports several kinds of files. On Android, there's an similar method [android.actionViewIntent](https://github.com/wkh237/react-native-fetch-blob/wiki/Android-API#user-content-actionviewintent).
+Open a file in [UIDocumentInteractionController](https://developer.apple.com/reference/uikit/uidocumentinteractioncontroller), this is the default document viewer of iOS, supports several kinds of files. On Android, there's an similar method [android.actionViewIntent](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Android-API#user-content-actionviewintent).
 
 ### path:string 
 
@@ -26,7 +26,7 @@ RNFetchBlob.ios.previewDocument(pathToLocalFile)
 
 Show options menu for interact with the file.
 
-<img src="https://raw.githubusercontent.com/wkh237/react-native-fetch-blob/master/img/action-menu.png" width="300"/>
+<img src="https://github.com/RonRadtke/react-native-blob-util/blob/master/img/action-menu.png" width="300"/>
 
 ### path:string 
 

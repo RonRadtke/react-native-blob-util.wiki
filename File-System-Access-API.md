@@ -1,26 +1,26 @@
 # RNFetchBlob.fs
 
 File System API was introduced in `0.5.0`, including the following methods
-- [Differences between File Source (read it first)](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#differences-between-file-source)
-- [asset (0.6.2)](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#assetfilenamestringstring)
-- [dirs](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#dirs)
-- [createFile](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#createfilepath-data-encodingpromise)
-- [writeFile (0.6.0)](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#writefilepathstring-contentstring--array-encodingstringpromise)
-- [appendFile (0.6.0) ](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#appendfilepathstring-contentstring--arraynumber-encodingstring-promisenumber)
-- [readFile (0.6.0)](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#readfilepath-encodingpromise)
-- [hash (0.10.9)](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#hashpath-algorithm-promise)
-- [readStream](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#readstreampath-encoding-buffersize-interval-promisernfbreadstream)
-- [writeStream](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#writestreampathstring-encodingstringpromise)
-- [unlink](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#unlinkpathstringpromise)
-- [mkdir](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#mkdirpathstringpromise)
-- [ls](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#lspathstringpromise)
-- [mv](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#mvfromstring-tostringpromise)
-- [cp](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#cpsrcstring-deststringpromise)
-- [exists](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#existspathstringpromise)
-- [isDir](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#isdirpathstringpromise)
+- [Differences between File Source (read it first)](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#differences-between-file-source)
+- [asset (0.6.2)](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#assetfilenamestringstring)
+- [dirs](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#dirs)
+- [createFile](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#createfilepath-data-encodingpromise)
+- [writeFile (0.6.0)](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#writefilepathstring-contentstring--array-encodingstringpromise)
+- [appendFile (0.6.0) ](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#appendfilepathstring-contentstring--arraynumber-encodingstring-promisenumber)
+- [readFile (0.6.0)](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#readfilepath-encodingpromise)
+- [hash (0.10.9)](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#hashpath-algorithm-promise)
+- [readStream](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#readstreampath-encoding-buffersize-interval-promisernfbreadstream)
+- [writeStream](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#writestreampathstring-encodingstringpromise)
+- [unlink](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#unlinkpathstringpromise)
+- [mkdir](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#mkdirpathstringpromise)
+- [ls](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#lspathstringpromise)
+- [mv](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#mvfromstring-tostringpromise)
+- [cp](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#cpsrcstring-deststringpromise)
+- [exists](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#existspathstringpromise)
+- [isDir](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#isdirpathstringpromise)
 - [stat](#user-content-statpathstringpromisernfetchblobstat)
 - [lstat](#user-content-lstatpathstringpromisernfetchblobstat)
-- [scanFile (Android only)](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#scanfilepathstringpromise-androi-only)
+- [scanFile (Android only)](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#scanfilepathstringpromise-androi-only)
 - [df (check free storage space)](#user-content-df)
 
 ## Differences between File Source
@@ -50,7 +50,7 @@ fetch('POST', 'http://myupload.com/upload', {
     wrap(fs.asset('my-asset-file.png')))
 ```
 
-*For Android*: Gradle will compress bundled assets by default. In order to interact with asset files with this module, compression **must** be disabled. Please see [How to access files from assets](https://github.com/wkh237/react-native-fetch-blob/wiki/Trouble-Shooting#how-to-access-files-from-assets) for more detail.
+*For Android*: Gradle will compress bundled assets by default. In order to interact with asset files with this module, compression **must** be disabled. Please see [How to access files from assets](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Trouble-Shooting#how-to-access-files-from-assets) for more detail.
 
 **Files from Camera Roll**
 
@@ -264,7 +264,7 @@ RNFetchBlob.fs.hash(PATH_TO_READ, 'sha256')
 ```
 
 
-## readStream(path, encoding, bufferSize, interval): Promise<[RNFBReadStream](https://github.com/wkh237/react-native-fetch-blob/wiki/Classes#user-content-rnfetchblobreadstream)>
+## readStream(path, encoding, bufferSize, interval): Promise<[RNFBReadStream](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#user-content-rnfetchblobreadstream)>
 
 `0.5.0`
 
@@ -278,7 +278,7 @@ Buffer size of read stream, default to `4096` and `4095`(when encoding is `base6
 `0.9.4`
 This argument is introduced in 0.9.4, which limits the event dispatch frequency when sending chunks to JS context. You should set appropriate value along with bufferSize when reading large file. The number specifies the amount of time _in milliseconds_.
 
-`readStream` returns a promise which will resolve [RNFetchBlobReadStream](https://github.com/wkh237/react-native-fetch-blob/wiki/Classes#user-content-rnfetchblobreadstream).
+`readStream` returns a promise which will resolve [RNFetchBlobReadStream](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#user-content-rnfetchblobreadstream).
 
 ```js
 RNFetchBlob.fs.readStream(PATH_TO_READ, 'utf8')
@@ -383,11 +383,11 @@ RNFetchBlob.fs.unlink(path)
 .catch((err) => { ... })
 ```
 
-## lstat(path:string):Promise<[RNFetchBlobStat](https://github.com/wkh237/react-native-fetch-blob/wiki/Classes#rnfetchblobstat)>
+## lstat(path:string):Promise<[RNFetchBlobStat](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#rnfetchblobstat)>
 
 `0.5.0`
 
-Get statistic data of files in a directory, the result data will be an array of [RNFetchBlobStat](https://github.com/wkh237/react-native-fetch-blob/wiki/Classes#rnfetchblobstat) object.
+Get statistic data of files in a directory, the result data will be an array of [RNFetchBlobStat](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#rnfetchblobstat) object.
 
 ```js
 RNFetchBlob.fs.lstat(PATH_OF_A_FOLDER)
@@ -395,11 +395,11 @@ RNFetchBlob.fs.lstat(PATH_OF_A_FOLDER)
     .catch((err) => {})
 ```
 
-## stat(path:string):Promise<[RNFetchBlobStat](https://github.com/wkh237/react-native-fetch-blob/wiki/Classes#rnfetchblobstat)>
+## stat(path:string):Promise<[RNFetchBlobStat](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#rnfetchblobstat)>
 
 `0.5.0`
 
-Similar get statistic a data or a directory. the result data will be a [RNFetchBlobStat](https://github.com/wkh237/react-native-fetch-blob/wiki/Classes#rnfetchblobstat) object.
+Similar get statistic a data or a directory. the result data will be a [RNFetchBlobStat](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#rnfetchblobstat) object.
 
 ```js
 RNFetchBlob.fs.stat(PATH_OF_THE_TARGET)
@@ -411,7 +411,7 @@ RNFetchBlob.fs.stat(PATH_OF_THE_TARGET)
 
 `0.5.1`
 
-Connect `Media Scanner` and scan the file. see [Android Media Scanner, and Downloads App Support](https://github.com/wkh237/react-native-fetch-blob#user-content-android-media-scanner-and-download-manager-support) chapter for more information.
+Connect `Media Scanner` and scan the file. see [Android Media Scanner, and Downloads App Support](https://github.com/RonRadtke/react-native-blob-util/blob#user-content-android-media-scanner-and-download-manager-support) chapter for more information.
 
 ## asset(filename:string):string
 
@@ -423,7 +423,7 @@ When the file comes from app bundle assets, you should use this method to prepen
 let path = RNFetchBlob.fs.asset('my-asset.jpg')
 ```
 
-Asset files are `readonly`, therefore there's some limitations when dealing with assets. Please see [Differences between File Source](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#differences-between-file-source) for more detail.
+Asset files are `readonly`, therefore there's some limitations when dealing with assets. Please see [Differences between File Source](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#differences-between-file-source) for more detail.
 
 
 ## df():Promise<{ free: number, total: number }>

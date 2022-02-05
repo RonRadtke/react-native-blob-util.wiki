@@ -11,7 +11,7 @@ These APIs are still in experiment, we're trying to make file access related Web
 
 `0.8.0`
 
-> Replacing window.XMLHttpRequest will break the functionality of official `fetch` polyfill since it's base on XMLHttpRequest polyfill. However, [fetch replacement](https://github.com/wkh237/react-native-fetch-blob/wiki/Fetch-API#user-content-fetch-replacement) and [RNFetchBlob.fetch](https://github.com/wkh237/react-native-fetch-blob/wiki/Fetch-API#user-content-diagram) are still working and has more features, consider use them as an alternative of `fetch` when using XMLHttpRequest polyfill. 
+> Replacing window.XMLHttpRequest will break the functionality of official `fetch` polyfill since it's base on XMLHttpRequest polyfill. However, [fetch replacement](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/api#user-content-fetch-replacement) and [RNFetchBlob.fetch](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/api#user-content-diagram) are still working and has more features, consider use them as an alternative of `fetch` when using XMLHttpRequest polyfill. 
 
 Though React Native already have XMLHttpRequest polyfill, but it's not a complete implementation, for example, it's not extended `EventTarget`, and it does not support Blob. Our XMLHttpRequest polyfill has good integration with `RNFetchBlob.fs` API, because it uses `RNFetchBlob.fetch` under the hood. Also it's built for compatible with browser libraries.
 
@@ -106,7 +106,7 @@ Send request with the given body, this method can only be called when `readstate
 
 `0.8.0`
 
-Blob(Binary Large Object) usually contains a reference to a binary data which stored in file, and it is used very often in HTML5 when upload and download file. Blob object can be created by directly pass an Array, ArrayBuffer, ArrayBufferView, or an array contains mix of any of such objects to its constructor. In RNFetchBlob, you can also create a Blob object from `string`, `BASE64 encoded string`, and `path of a file` by [specifying correspond content type](https://github.com/wkh237/react-native-fetch-blob/wiki/Web-API-Polyfills-(work-in-progress)#options---type--string-endings--not-supported-) to the Blob object.
+Blob(Binary Large Object) usually contains a reference to a binary data which stored in file, and it is used very often in HTML5 when upload and download file. Blob object can be created by directly pass an Array, ArrayBuffer, ArrayBufferView, or an array contains mix of any of such objects to its constructor. In RNFetchBlob, you can also create a Blob object from `string`, `BASE64 encoded string`, and `path of a file` by [specifying correspond content type](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Web-API-Polyfills-(work-in-progress)#options---type--string-endings--not-supported-) to the Blob object.
 
 ### Properties
 

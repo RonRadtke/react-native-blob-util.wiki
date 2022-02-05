@@ -3,9 +3,9 @@
 - [RNFetchBlobAndroidDownloadOption](#user-content-rnfetchblobandroiddownloadoption)
 - [RNFetchBlobConfig](#user-content-rnfetchblobconfig)
 - [RNFetchBlobResponse](#user-content-rnfetchblobresponse)
-- [RNFetchBlobResponseInfo](https://github.com/wkh237/react-native-fetch-blob/wiki/Classes#rnfetchblobresponseinfo)
-- [RNFetchBlobStat](https://github.com/wkh237/react-native-fetch-blob/wiki/Classes#rnfetchblobstat)
-- [StatefulPromise](https://github.com/wkh237/react-native-fetch-blob/wiki/Classes#statefulpromise)
+- [RNFetchBlobResponseInfo](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#rnfetchblobresponseinfo)
+- [RNFetchBlobStat](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#rnfetchblobstat)
+- [StatefulPromise](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Classes#statefulpromise)
 - [RNFetchBlobReadStream](#user-content-rnfetchblobreadstream)
 - [RNFetchBlobWriteStream](#user-content-rnfetchblobwritestream)
 
@@ -13,7 +13,7 @@
 
 `0.10.6`
 
-Option object for Android Download manager API like [android.addCompleteDownload](https://github.com/wkh237/react-native-fetch-blob/wiki/Android-API#androidaddcompletedownloadoptionsandroiddownloadoptionpromise) 
+Option object for Android Download manager API like [android.addCompleteDownload](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/Android-API#androidaddcompletedownloadoptionsandroiddownloadoptionpromise) 
 
 ### title:string
 
@@ -43,7 +43,7 @@ A set of configurations that will be injected into a `fetch` method, with the fo
 
 `0.10.6`
 
-Set this flag to `true` if you wish the request can last as long as possible even the app entering background. Notice that when enable background task, the `timeout` does not take effect, also the redirect record will be empty. See [#368](https://github.com/wkh237/react-native-fetch-blob/issues/368)
+Set this flag to `true` if you wish the request can last as long as possible even the app entering background. Notice that when enable background task, the `timeout` does not take effect, also the redirect record will be empty. See [#368](https://github.com/RonRadtke/react-native-blob-util/blob/issues/368)
 
 ### overwrite:boolean
 
@@ -176,7 +176,7 @@ RNFetchBlob.fetch response type, in RNFetchBlob.fetch response, when the respons
 
 `0.5.0`
 
-Statistic data of a file, see the following sample object. This object usually comes from [stat](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#statpathstringpromise) and [lstat](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#lstatpathstringpromise) API
+Statistic data of a file, see the following sample object. This object usually comes from [stat](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#statpathstringpromise) and [lstat](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#lstatpathstringpromise) API
 
 ```js
 {
@@ -221,7 +221,7 @@ Add an event listener which triggers when data receiving from server.
 
 `0.9.6`
 
-Add an event listener with custom configuration, [see usage](https://github.com/wkh237/react-native-fetch-blob/wiki/Fetch-API#fetchprogressconfig-eventlistenerpromisernfetchblobresponse).
+Add an event listener with custom configuration, [see usage](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/api#fetchprogressconfig-eventlistenerpromisernfetchblobresponse).
 
 ### uploadProgress((sent, total) => void)
 
@@ -231,7 +231,7 @@ Add an event listener which triggers when data chunks sent to server.
 
 ### uploadProgress(config ,(sent, total) => void)
 
-Add an event listener with custom configuration, [see usage](https://github.com/wkh237/react-native-fetch-blob/wiki/Fetch-API#fetchprogressconfig-eventlistenerpromisernfetchblobresponse).
+Add an event listener with custom configuration, [see usage](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/api#fetchprogressconfig-eventlistenerpromisernfetchblobresponse).
 
 ### expire(() => void)
 
@@ -251,7 +251,7 @@ RNFetchBlob.fetch('GET', 'http://example.com')
 
 `0.5.0`
 
-A file stream instance created by [fs.readStream](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#user-content-readstreampath-encoding-buffersize-intervalpromisernfbreadstream)
+A file stream instance created by [fs.readStream](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#user-content-readstreampath-encoding-buffersize-intervalpromisernfbreadstream)
 
 ### Methods
 
@@ -276,7 +276,7 @@ Register an event handler which invoked when stream reaches end of file.
 
 `0.5.0`
 
-A file stream instance created by [fs.writeStream](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#writestreampathstring-encodingstringpromise)
+A file stream instance created by [fs.writeStream](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#writestreampathstring-encodingstringpromise)
 
 ### Methods
 

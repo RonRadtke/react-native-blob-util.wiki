@@ -24,7 +24,7 @@ Upon removing the file, you have to apply `fs.scanFile` again on the file's path
 
 Since we are not implementing FileReader polyfill, you might run into this error in some cases.
 
-If you're facing this problem with Blob polyfill in `Debug Mode`, try replace `window.fetch` with [fetch replacement](https://github.com/wkh237/react-native-fetch-blob/wiki/Fetch-API#user-content-fetch-replacement) should fix it.
+If you're facing this problem with Blob polyfill in `Debug Mode`, try replace `window.fetch` with [fetch replacement](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/api#user-content-fetch-replacement) should fix it.
 
 ### version 0.7.0+ does not work with react-native 0.27 (Android)
 
@@ -47,7 +47,7 @@ Try to remove duplicated `new RNFetchBlobPacket()` in `MainApplication.java`
 
 ### RNFetchBlob.fetch is not a function
 
-[source #58](https://github.com/wkh237/react-native-fetch-blob/issues/58)
+[source #58](https://github.com/RonRadtke/react-native-blob-util/blob/issues/58)
 
 This usually means that you're using ES5, you use `require('react-native-fetch-blob')` instead of `import RNFetchBlob from 'react-native-fetch-blob'`. There's a very very good explanation on [StackOverflow](http://stackoverflow.com/questions/38457345/npm-react-native-fetch-blob-rnfetchblob-fetch-is-not-a-function)
 
@@ -70,15 +70,15 @@ This usually happens when the RNFetchBlob deployment target version is incorrect
 
 Open `.xcodeproj` of your app and open the `Libraries` folder in left side tree view
 
-<img src="https://github.com/wkh237/react-native-fetch-blob/blob/master/img/issue_57_1.png" width="320"/>
+<img src="https://github.com/RonRadtke/react-native-blob-util/blob/blob/master/img/issue_57_1.png" width="320"/>
 
 Find project -> RNFetchBlob, click on it
 
-<img src="https://github.com/wkh237/react-native-fetch-blob/blob/master/img/issue_57_2.png" width="320"/>
+<img src="https://github.com/RonRadtke/react-native-blob-util/blob/blob/master/img/issue_57_2.png" width="320"/>
 
 Change the deployment target to `8.0`
 
-<img src="https://github.com/wkh237/react-native-fetch-blob/blob/master/img/issue_57_3.png" width="320"/>
+<img src="https://github.com/RonRadtke/react-native-blob-util/blob/blob/master/img/issue_57_3.png" width="320"/>
 
 Rebuild the project again
 
@@ -102,15 +102,15 @@ ARC forbids synthesizing a property of an Objective-C ..
 
 You should try to upgrade Xcode to version >= `7.3` or upgrade `react-native-fetch-blob` to latest version, because we have already solved this problem. 
 
-see also [#31](https://github.com/wkh237/react-native-fetch-blob/issues/31)
+see also [#31](https://github.com/RonRadtke/react-native-blob-util/blob/issues/31)
 
 ### Undefined is not an object (evaluating 'RNFetchBlob.DocumentDir')
 
-Error messages like `XXX is undefined`, `could not found RNFetchBlob ...` usually because the package does not properly installed, there're some closed issues about installation problems [#51](https://github.com/wkh237/react-native-fetch-blob/issues/51), [#12](https://github.com/wkh237/react-native-fetch-blob/issues/12), [#30](https://github.com/wkh237/react-native-fetch-blob/issues/30)
+Error messages like `XXX is undefined`, `could not found RNFetchBlob ...` usually because the package does not properly installed, there're some closed issues about installation problems [#51](https://github.com/RonRadtke/react-native-blob-util/blob/issues/51), [#12](https://github.com/RonRadtke/react-native-blob-util/blob/issues/12), [#30](https://github.com/RonRadtke/react-native-blob-util/blob/issues/30)
 
 ### How to access files from assets
 
-After `0.6.2` you can access files inside app bundle by simply adding the prefix `bundle-assets://` before the filename. You can also wrap the filename by [fs.asset](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#assetfilenamestringstring) API. For example, upload a file from assets
+After `0.6.2` you can access files inside app bundle by simply adding the prefix `bundle-assets://` before the filename. You can also wrap the filename by [fs.asset](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#assetfilenamestringstring) API. For example, upload a file from assets
 
 ```js
 
@@ -121,7 +121,7 @@ RNFetchBlob
     .then((resp) => { ... })
 ```
 
-Generally you can access the file as usual once you wrap the file name by [fs.asset](https://github.com/wkh237/react-native-fetch-blob/wiki/File-System-Access-API#assetfilenamestringstring), but keep in mind, assets files are `readonly`, so you are not be able to remove, or change them.
+Generally you can access the file as usual once you wrap the file name by [fs.asset](https://github.com/RonRadtke/react-native-blob-util/blob/wiki/File-System-Access-API#assetfilenamestringstring), but keep in mind, assets files are `readonly`, so you are not be able to remove, or change them.
 
 On Android, files should be placed in the android/app/src/main/assets/ folder or a subfolder of this directory. **The asset file must not be compressed in the APK.** If the file type is not one automatically excluded from compression by aapt, the extension type can be added to the aaptOptions in build.gradle as such:
 
@@ -140,7 +140,7 @@ The column _method_ should indicate no compression.
 
 ### fs.readStream is freezing JS thread
 
-By default, `readStream` uses a very small buffer (4kb), when the file is large, the `onData` events will likely becomes heavy overhead to JS thread, the solution is increase the `bufferSize` to reduce the amount of event, but keep in mind if the buffer size is too large (greater than heap limit), it will crash the app. For more discussion see [#118](https://github.com/wkh237/react-native-fetch-blob/issues/118). 
+By default, `readStream` uses a very small buffer (4kb), when the file is large, the `onData` events will likely becomes heavy overhead to JS thread, the solution is increase the `bufferSize` to reduce the amount of event, but keep in mind if the buffer size is too large (greater than heap limit), it will crash the app. For more discussion see [#118](https://github.com/RonRadtke/react-native-blob-util/blob/issues/118). 
 
 ### Firebase login and other API calls no response after replace the XMLHttpRequest
 
