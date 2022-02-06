@@ -72,7 +72,7 @@ Copies an entry form the media storage to the apps internal storage.
 <br>
 This method is very useful if you for example want to upload a file from meda storage to the server. As stated above, rows in the media store are not required to have a path you can use. So the only save way to send a file is by first copying it to the internal storage. (Or use a stream, which currently isn't supported by the lib)
 ````js
-let destpath = ReactNativeBlobUtil.dirs.CacheDir + '/image.png';
+let destpath = ReactNativeBlobUtil.fs.dirs.CacheDir + '/image.png';
 await ReactNativeBlobUtil.MediaCollection.copyToInternal('content://....', // content uri of the entry in the media storage
         destpath // path to destination the entry should be copied to
 );
