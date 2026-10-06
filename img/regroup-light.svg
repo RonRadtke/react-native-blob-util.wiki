@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="d" width="920" viewBox="0 0 920 390" role="img" aria-label="Five boxes on the left (android, ios, MediaCollection, old fs names, flat config keys) send their members to four boxes on the right (open, media, fs, config); the arrows carry the number of calls that move.">
+<style>
+svg.d { font-family: ui-monospace, Menlo, Consolas, "Liberation Mono", monospace; color: #1f2328; }
+svg.d .n { fill: #ffffff; stroke: #1f2328; stroke-width: 1.2; }
+svg.d .n-new { stroke: #0c6c78; }
+svg.d .n-old { stroke: #96661a; stroke-dasharray: 4 3; }
+svg.d .n-bad { stroke: #a63b3b; fill: #f7e2e2; }
+svg.d .n-soft { fill: #e0eff1; stroke: none; }
+svg.d .hollow { fill: none; }
+svg.d .e { fill: none; stroke: #1f2328; stroke-width: 1.2; }
+svg.d .e-bad { stroke: #a63b3b; }
+svg.d .e-old { stroke: #96661a; }
+svg.d text { fill: #1f2328; font-size: 12px; }
+svg.d .t11 { font-size: 11px; }
+svg.d .m { fill: #656d76; }
+svg.d .ac { fill: #0c6c78; }
+svg.d .bd { fill: #a63b3b; }
+svg.d .od { fill: #96661a; }
+svg.d .b { font-weight: 600; }
+svg.d .sans { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+svg.d .halo { paint-order: stroke; stroke: #ffffff; stroke-width: 5px; stroke-linejoin: round; font-weight: 600; }
+svg.d marker path { fill: #1f2328; }
+svg.d marker.bad path { fill: #a63b3b; }
+</style>
+      <defs><marker id="ar6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
+      <text x="12" y="24" class="t11 m sans">0.x: grouped by platform</text>
+      <text x="588" y="24" class="t11 m sans">1.0: grouped by what a call does</text>
+
+      <rect x="12" y="40" width="280" height="44" rx="6" class="n n-old"/>
+      <text x="24" y="59" class="b od">android</text><text x="24" y="75" class="t11 m">6 calls, Android only</text>
+      <rect x="12" y="100" width="280" height="44" rx="6" class="n n-old"/>
+      <text x="24" y="119" class="b od">ios</text><text x="24" y="135" class="t11 m">8 calls, iOS only</text>
+      <rect x="12" y="160" width="280" height="44" rx="6" class="n n-old"/>
+      <text x="24" y="179" class="b od">MediaCollection</text><text x="24" y="195" class="t11 m">9 names for 5 calls, Android only</text>
+      <rect x="12" y="220" width="280" height="44" rx="6" class="n n-old"/>
+      <text x="24" y="239" class="b od">fs: old names</text><text x="24" y="255" class="t11 m">scanFile · lstat · *WithTransform · *AppGroup</text>
+      <rect x="12" y="280" width="280" height="44" rx="6" class="n n-old"/>
+      <text x="24" y="299" class="b od">config: flat keys</text><text x="24" y="315" class="t11 m">transformFile · addAndroidDownloads · wifiOnly …</text>
+
+      <rect x="588" y="40" width="320" height="56" rx="6" class="n n-new"/>
+      <text x="600" y="59" class="b ac">open</text><text x="896" y="59" text-anchor="end" class="t11 m">Android, iOS</text>
+      <text x="600" y="76" class="t11">file · chooser · optionsMenu · pick</text>
+      <rect x="588" y="112" width="320" height="70" rx="6" class="n n-new"/>
+      <text x="600" y="131" class="b ac">media</text><text x="896" y="131" text-anchor="end" class="t11 m">Android only</text>
+      <text x="600" y="148" class="t11">createFile · write · copyToMediaStore ·</text>
+      <text x="600" y="164" class="t11">copyToInternal · read · addDownload · scan</text>
+      <rect x="588" y="198" width="320" height="83" rx="6" class="n n-new"/>
+      <text x="600" y="217" class="b ac">fs gains</text>
+      <text x="600" y="234" class="t11">sdCardDir · sdCardApplicationDir (Android)</text>
+      <text x="600" y="250" class="t11">excludeFromBackup · appGroupDir(Sync) (iOS)</text>
+      <text x="600" y="266" class="t11">ls({stats}) · readFile/writeFile({transform})</text>
+      <rect x="588" y="297" width="320" height="70" rx="6" class="n n-new"/>
+      <text x="600" y="316" class="b ac">config</text>
+      <text x="600" y="333" class="t11">transform · android: {downloadManager,</text>
+      <text x="600" y="349" class="t11">wifiOnly, targetHostIp} · ios: {backgroundTask}</text>
+
+      <line x1="292" y1="52" x2="586" y2="58" class="e" marker-end="url(#ar6)"/>
+      <text x="381" y="58" text-anchor="middle" class="t11 halo">2</text>
+      <line x1="292" y1="62" x2="586" y2="130" class="e" marker-end="url(#ar6)"/>
+      <text x="381" y="86" text-anchor="middle" class="t11 halo">2</text>
+      <line x1="292" y1="72" x2="586" y2="222" class="e" marker-end="url(#ar6)"/>
+      <text x="381" y="121" text-anchor="middle" class="t11 halo">2</text>
+      <line x1="292" y1="112" x2="586" y2="78" class="e" marker-end="url(#ar6)"/>
+      <text x="499" y="92" text-anchor="middle" class="t11 halo">5</text>
+      <line x1="292" y1="132" x2="586" y2="240" class="e" marker-end="url(#ar6)"/>
+      <text x="499" y="212" text-anchor="middle" class="t11 halo">3</text>
+      <line x1="292" y1="182" x2="586" y2="150" class="e" marker-end="url(#ar6)"/>
+      <text x="351" y="180" text-anchor="middle" class="t11 halo">5</text>
+      <line x1="292" y1="232" x2="586" y2="170" class="e" marker-end="url(#ar6)"/>
+      <text x="499" y="193" text-anchor="middle" class="t11 halo">1</text>
+      <line x1="292" y1="252" x2="586" y2="258" class="e" marker-end="url(#ar6)"/>
+      <text x="381" y="258" text-anchor="middle" class="t11 halo">5</text>
+      <line x1="292" y1="302" x2="586" y2="332" class="e" marker-end="url(#ar6)"/>
+      <text x="440" y="321" text-anchor="middle" class="t11 halo">5</text>
+    </svg>

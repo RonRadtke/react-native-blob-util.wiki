@@ -1,3 +1,5 @@
+> **This page describes the API before 1.0** (up to 0.25, under the RNFetchBlob names). For 1.0 see [Home](Home), the [README](https://github.com/RonRadtke/react-native-blob-util#readme) and [Migrating from 0.x](Migrating-from-0.x).
+
 This document contains examples and API specifications of our network module and newly introduced `fetch replacement`, basically they're providing the same functionalities, however, the fetch replacement provides a much more familiar development experience.
 
 > After `0.9.4` fetch API will not use `Chunked` encoding by default. You have to **explicitly enable it** by setting header `Transfer-Encoding` to `Chunked`.

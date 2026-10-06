@@ -1,3 +1,5 @@
+> **This page describes the API before 1.0** (up to 0.25, under the RNFetchBlob names). For 1.0 see [Home](Home), the [README](https://github.com/RonRadtke/react-native-blob-util#readme) and [Migrating from 0.x](Migrating-from-0.x).
+
 ## Index
 
 - [How to remove files from Android's default apps?](#user-content-how-to-remove-files-from-androids-default-apps)

@@ -1,3 +1,5 @@
+> **This page describes the API before 1.0** (up to 0.25, under the RNFetchBlob names). For 1.0 see [Home](Home), the [README](https://github.com/RonRadtke/react-native-blob-util#readme) and [Migrating from 0.x](Migrating-from-0.x).
+
 # RNFetchBlob.ios
 
 - [openDocument](#user-content-iosopendocumentpathstring)
