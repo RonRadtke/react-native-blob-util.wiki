@@ -1,81 +1,50 @@
-> **This page describes the API before 1.0** (up to 0.25, under the RNFetchBlob names). For 1.0 see [Home](Home), the [README](https://github.com/RonRadtke/react-native-blob-util#readme) and [Migrating from 0.x](Migrating-from-0.x).
+React Native's autolinking links react-native-blob-util on both platforms, so there is
+nothing to link by hand. This page covers the two cases where you still touch it.
 
-## Index
+### iOS
 
-- [Link Android Package](#user-content-link-android-package)
-- [Link IOS Package](#user-content-link-ios-package)
+Run `pod install` in your app's `ios` folder after installing or upgrading the package.
+On React Native 0.87 and newer, Swift Package Manager autolinking works as well (1.1.0 and
+newer; on React Native 0.88 from 1.1.1).
 
-### General
-If you're using RN 0.60 or higher, manuall linking should not be required anymore.
+There is no Xcode project to drag into your app: `ios/ReactNativeBlobUtil.xcodeproj` was
+removed in 1.0, and it had stopped matching the sources long before that. Linking through
+CocoaPods or Swift Package Manager is the only supported way.
 
-### Link Android Package
+### Android
 
-Open `android/app/build.gradle`, add this line
+Autolinking registers the package. If your app turns autolinking off for this library and
+registers packages itself, the names are:
 
-```diff
+`android/settings.gradle`
+
+```gradle
+include ':react-native-blob-util'
+project(':react-native-blob-util').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-blob-util/android')
+```
+
+`android/app/build.gradle`
+
+```gradle
 dependencies {
-    ...
-+    compile project(':react-native-fetch-blob')                                                                      
+    implementation project(':react-native-blob-util')
 }
 ```
 
-Open `android/settings.gradle`, and add these lines which will add RNFetchBlob Android project dependency to your app.
+`MainApplication.kt`
 
-```diff
-include ':app'      
-+ include ':react-native-fetch-blob'                                                                                                  
-+ project(':react-native-fetch-blob').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-fetch-blob/android')                        
+```kotlin
+import com.ReactNativeBlobUtil.ReactNativeBlobUtilPackage
+
+// in getPackages():
+add(ReactNativeBlobUtilPackage())
 ```
 
-Add these lines to `MainApplication.java`, so that RNFetchBlob package becomes part of react native package.
+The class keeps its name and its no-argument constructor in 1.x, so a `MainApplication.java`
+that registers `new ReactNativeBlobUtilPackage()` keeps compiling.
 
-```diff
-...
-+ import com.RNFetchBlob.RNFetchBlobPackage;                                                                                 
-...
-protected List<ReactPackage> getPackages() {
-      return Arrays.<ReactPackage>asList(
-          new MainReactPackage(),
-+          new RNFetchBlobPackage()                                                                                         
-      );
-    }
-  };
-...
-```
+Older versions of this page used the names of react-native-fetch-blob (`RNFetchBlobPackage`,
+`:react-native-fetch-blob`), the project this one was forked from. They never applied to
+react-native-blob-util.
 
-For projects < 0.28
-
-React Native has changed OkHttp version in 0.27, if your project is older than 0.28 you have to explicitly specify OkHttp version in `node_modules/react-native-fetch-blob/android/build.gradle`
-
-```diff
-dependencies {
-    compile 'com.facebook.react:react-native:+'
-+    compile 'com.squareup.okhttp3:okhttp:3.4.1'                                                                                           
--    //{RNFetchBlob_PRE_0.28_DEPDENDENCY}                                                                         
-}
-
-```
-
-> If you still having problem on installing this package, please check the [trouble shooting page](https://github.com/RonRadtke/react-native-blob-util/wiki/Trouble-Shooting) or [file an issue](https://github.com/RonRadtke/react-native-blob-util/issues/new)
-
-### Link IOS Package
-
-Open Xcode expand your project in the navigator and right-click `Libraries`, select `Add files to ..`
-
-![](https://github.com/RonRadtke/react-native-blob-util/blob/master/img/ios-1.png)
-
-Select `node_modules/react-native-fetch-blob/ios/RNFetchBlob.xcodeproj`
-
-![](https://github.com/RonRadtke/react-native-blob-util/blob/master/img/ios-2.png)
-
-Click your project in navigator, select your project in **TARGET**, then click `General`
-
-![](https://github.com/RonRadtke/react-native-blob-util/blob/master/img/ios-3.png)
-
-Click `+ sign` under **Linked Frameworks and Libraries**
-
-![](https://github.com/RonRadtke/react-native-blob-util/blob/master/img/ios-4.png)
-
-Select and add `libRNFetchBlob.a`
-
-![](https://github.com/RonRadtke/react-native-blob-util/blob/master/img/ios-5.png)
+> Still stuck? See [Trouble Shooting](Trouble-Shooting) or [open an issue](https://github.com/RonRadtke/react-native-blob-util/issues/new).
